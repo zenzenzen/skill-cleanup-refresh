@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Cleanup & Refresh"
+  short_description: "Refresh installed agent skills and clear stale copies"
+  default_prompt: "Use $skill-cleanup-refresh to inventory my installed skills, compare verified upstreams, update supported installs, and clean up stale copies within the scope I requested."

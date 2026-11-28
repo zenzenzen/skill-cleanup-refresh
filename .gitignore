@@ -1,0 +1,6 @@
+.DS_Store
+.docpipe/
+*.pyc
+__pycache__/
+inventory/
+downloads/
