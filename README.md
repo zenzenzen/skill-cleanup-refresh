@@ -1,5 +1,7 @@
 # Skill cleanup and refresh
 
+![Skill Cleanup and Refresh: Find and update installed skills across your machines.](.github/branding/banner.jpg)
+
 This skill helps an agent update installed skills across hosts and free space held by old copies. It keeps the inventory tied to files and upstream commits the agent actually checked. A bot can follow [SKILL.md](SKILL.md) directly. The diagram shows the same sequence for a person reviewing the run.
 
 ```mermaid
