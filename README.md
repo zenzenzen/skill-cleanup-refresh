@@ -47,7 +47,7 @@ For a repeatable run, record one row per installed entry. A JSON object with the
 }
 ```
 
-Use `current`, `update available`, `locally modified`, `upstream removed or renamed`, or `origin unknown` for `status`. An inventory may contain private paths and names. Keep it on the owner’s machine unless they ask to share it.
+Use `current`, `update available`, `locally modified`, `upstream removed or renamed`, or `origin unknown` for freshness `status`. Record a separate retention decision (active, on demand, reversibly disabled, native replacement, removal candidate), observed use or unknown, tested host/model/effort and substitute evidence. An inventory may contain private paths and names. Keep it on the owner’s machine unless they ask to share it.
 
 ## Install
 

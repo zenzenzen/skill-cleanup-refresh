@@ -17,7 +17,11 @@ Use the host’s native skill or plugin manager for managed packages. Leave runt
 
 For each active skill entry, record its host, path, name, directory or symlink type, resolved target, file digest, declared version if present, and source evidence. Record the size and location of backup directories separately. Identify the actual source through a checkout remote, a package manifest, a recorded installer, or a byte-for-byte source match. Label an uncertain source as unknown.
 
-Compare each identified source with its live upstream ref or release and inspect the files changed since the installed version. Group the result as current, update available, locally modified, upstream removed or renamed, and origin unknown. Check for a prior update in the current session before downloading it again. Preserve a local modification until its owner and purpose are understood.
+Compare against an exact upstream ref; preserve unresolved local changes. Keep two separate statuses: **freshness** (current, update available, locally modified, upstream removed or renamed, origin unknown) and **retention** (active, on demand, reversibly disabled, replaced by a native capability, removal candidate). A missing usage record means unknown, not unused. Check for a prior update before downloading again.
+
+## Test native overlap before trimming
+
+Distinguish installed, enabled, discovered, actually loaded and causally useful. On Codex, verify the actual host model, effort and discoverability; Astra 6.2 and 6.3 are distinct test conditions, and persistent reasoning is a separate Astra 6.3 capability only where the host confirms it. A native tool or a shorter prompt does not establish parity. Compare one change at a time on the same model, scope and frozen tests, preserving approval and deterministic checks. Verify which instructions and tools each run could actually see; an ignore flag or fresh worktree alone is insufficient. Prefer a native explicit/on-demand switch or reversible disable, then confirm discovery on a fresh turn. Do not treat an unopened skill or advertised feature as grounds for deletion.
 
 ## Prepare each update
 
